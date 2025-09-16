@@ -1,0 +1,61 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+  padding: 20px;
+}
+
+.timetable {
+  max-width: 1000px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+
+header h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+thead th {
+  background: #f0f0f0;
+  font-size: 0.9rem;
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: center;
+}
+
+tbody td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  font-size: 0.85rem;
+  vertical-align: top;
+}
+
+tbody td strong {
+  display: block;
+  margin-bottom: 3px;
+  font-size: 0.9rem;
+  color: #000;
+}
+
+.day {
+  background: #efefef;
+  font-weight: bold;
+  text-align: center;
+  width: 50px;
+}
+
+footer {
+  margin-top: 15px;
+  font-size: 0.8rem;
+  text-align: right;
+  color: #555;
+}
